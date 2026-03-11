@@ -1,0 +1,38 @@
+[project]
+name = "case-report-pdf-pipeline"
+version = "0.1.0"
+description = "Extract structured information from medical case report PDFs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "pymupdf>=1.24.0",
+    "pdfplumber>=0.11.0",
+    "anthropic>=0.40.0",
+    "pandas>=2.0.0",
+    "click>=8.0.0",
+    "tqdm>=4.66.0",
+    "pyyaml>=6.0.0",
+    "lxml>=5.0.0",
+    "pypdf>=4.0.0",
+    "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-asyncio>=0.23.0",
+]
+ocr = [
+    "ocrmypdf>=16.0.0",
+]
+
+[project.scripts]
+case-report-extract = "src.main:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

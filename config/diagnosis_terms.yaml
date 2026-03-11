@@ -1,0 +1,164 @@
+# Diagnosis Terminology Dictionary
+# Used for identifying interim/working diagnoses and final/confirmed diagnoses
+# in medical case reports.
+
+interim_diagnosis:
+  # Keywords that indicate a working/provisional diagnosis
+  keywords:
+    - working diagnosis
+    - working hypothesis
+    - provisional diagnosis
+    - provisional assessment
+    - preliminary diagnosis
+    - preliminary impression
+    - initial diagnosis
+    - initial impression
+    - initial assessment
+    - presumptive diagnosis
+    - presumed diagnosis
+    - suspected diagnosis
+    - suspected case of
+    - tentative diagnosis
+    - clinical diagnosis
+    - clinical impression
+    - clinical suspicion
+    - differential diagnosis
+    - differential diagnoses
+
+  # Verb phrase patterns (regex)
+  verb_patterns:
+    - "was (initially|presumed|suspected) (to be|to have)"
+    - "initially (thought|considered|diagnosed)"
+    - "differential diagnosis included"
+    - "raised suspicion for"
+    - "empirical(ly)? treat(ed|ment)"
+    - "was considered (as|to be)"
+    - "provisionally diagnosed (with|as)"
+    - "working diagnosis of .+ was made"
+    - "clinical diagnosis of"
+    - "presumptive diagnosis of"
+    - "suspected (to have|of having)"
+
+  # Context markers indicating interim diagnosis
+  context_markers:
+    - at presentation
+    - on admission
+    - initially
+    - at first
+    - prior to confirmation
+    - before definitive testing
+    - empirically treated for
+    - started on empirical treatment
+    - pending further investigation
+    - awaiting confirmation
+    - based on clinical findings
+
+final_diagnosis:
+  # Keywords that indicate a confirmed/final diagnosis
+  keywords:
+    - final diagnosis
+    - final assessment
+    - definitive diagnosis
+    - confirmed diagnosis
+    - confirmed case of
+    - established diagnosis
+    - histopathological diagnosis
+    - histopathologic diagnosis
+    - pathological diagnosis
+    - pathologic diagnosis
+    - tissue diagnosis
+    - biopsy-proven
+    - biopsy-confirmed
+    - autopsy diagnosis
+    - autopsy findings revealed
+    - definitive identification
+
+  # Verb phrase patterns (regex)
+  verb_patterns:
+    - "diagnosis was (confirmed|established)"
+    - "(histopathology|biopsy|pathology) (revealed|showed|confirmed|demonstrated)"
+    - "was (ultimately|finally) diagnosed"
+    - "(culture|PCR|serology) confirmed"
+    - "final diagnosis (was|is|:)"
+    - "diagnosis (was|is) confirmed by"
+    - "was diagnosed with .+ based on"
+    - "diagnosis was established through"
+    - "pathology report confirmed"
+    - "culture grew"
+    - "serological testing confirmed"
+    - "molecular testing confirmed"
+    - "genetic analysis (revealed|confirmed)"
+    - "immunohistochemistry (showed|confirmed|demonstrated)"
+
+  # Methods that confirm a diagnosis
+  confirmation_methods:
+    - histopathology
+    - histopathological examination
+    - biopsy
+    - excisional biopsy
+    - incisional biopsy
+    - needle biopsy
+    - core biopsy
+    - fine needle aspiration
+    - FNA
+    - cytology
+    - cytological examination
+    - culture and sensitivity
+    - blood culture
+    - tissue culture
+    - PCR
+    - polymerase chain reaction
+    - RT-PCR
+    - serology
+    - serological testing
+    - immunohistochemistry
+    - IHC
+    - flow cytometry
+    - genetic testing
+    - molecular testing
+    - DNA analysis
+    - RNA analysis
+    - autopsy
+    - post-mortem examination
+    - surgical findings
+    - intraoperative findings
+    - electron microscopy
+    - mass spectrometry
+    - MALDI-TOF
+    - next-generation sequencing
+    - NGS
+    - whole exome sequencing
+    - WES
+
+# Section headers commonly found in case reports
+section_headers:
+  abstract:
+    - abstract
+    - summary
+    - synopsis
+
+  case_presentation:
+    - case presentation
+    - case report
+    - case description
+    - case summary
+    - clinical presentation
+    - patient presentation
+    - history of present illness
+    - presenting complaint
+    - clinical case
+
+  discussion:
+    - discussion
+    - conclusions
+    - conclusion
+    - comment
+    - commentary
+    - analysis
+
+  diagnosis:
+    - diagnosis
+    - diagnoses
+    - diagnostic workup
+    - diagnostic assessment
+    - diagnostic evaluation
